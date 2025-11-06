@@ -14,7 +14,7 @@ https://react-shopping-list-mgomez.vercel.app
 
 ## Screenshot
 <p align="center">
-  <img src="docs/screenshot.png" width="900" alt="Shopping List app screenshot" />
+  <img src="docs/screenshot.png" width="700" alt="Shopping List app screenshot" />
 </p>
 
 ## Features (MVP)
