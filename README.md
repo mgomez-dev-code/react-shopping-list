@@ -1,23 +1,36 @@
 # React Shopping List (Vite + TypeScript)
+
 [![Vercel](https://img.shields.io/badge/Deploy-Vercel-black)](https://react-shopping-list-mgomez.vercel.app)
 ![React](https://img.shields.io/badge/React-18-61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6)
 ![Vite](https://img.shields.io/badge/Vite-7-646CFF)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4-38B2AC)
+![Vercel Deploy](https://deploy-badge.vercel.app/vercel/react-shopping-list-mgomez)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A small SPA to manage a shopping list.  
 This project demonstrates modern React with TypeScript, clean structure, and clear code comments in English.
 
 ## Live Demo
+
 https://react-shopping-list-mgomez.vercel.app
 
+## Deployment
+
+This project is automatically deployed using Vercel with GitHub integration.
+
+- Every push to `main` triggers a production deployment
+- Pull requests generate preview deployments
+- Build, optimization, and hosting are handled by Vercel
+
 ## Screenshot
+
 <p align="center">
   <img src="docs/screenshot.png" width="700" alt="Shopping List app screenshot" />
 </p>
 
 ## Features (MVP)
+
 - 🧠 Global state with **Context + Reducer** (typed actions & state)
 - ➕ Add items, ✏️ inline edit (name & quantity), ✅ toggle purchased, 🗑️ delete
 - 🧹 **Clear purchased** and **Clear all**
@@ -28,6 +41,7 @@ https://react-shopping-list-mgomez.vercel.app
 - 🚀 Deployed on **Vercel** (CI on push to `main`)
 
 ## Tech Stack
+
 - React 18 + TypeScript
 - Vite
 - Tailwind CSS v4
@@ -46,6 +60,7 @@ https://react-shopping-list-mgomez.vercel.app
     # open http://localhost:4173
 
 ## Project Structure
+
     react-shopping-list/
     ├─ src/
     │  ├─ components/
@@ -70,18 +85,20 @@ https://react-shopping-list-mgomez.vercel.app
     ├─ vite.config.ts
     └─ README.md
 
-
 ## Architecture Notes
+
 - **State management:** Context + Reducer (pure functions, predictable updates).
 - **Persistence:** `localStorage` under the key `shopping_state`.
 - **UI state vs. app state:** the current filter is UI state (component), items are global (context).
 - **Tailwind v4:** configured with `postcss.config.cjs` and `tailwind.config.cjs`; CSS entry uses `@import "tailwindcss"`.
 
 ## Next Steps (nice-to-haves)
+
 - ✅ Unit tests with **Vitest + React Testing Library**
 - Sorting & simple categories/priorities
 - Basic empty states and micro-animations
 - ESLint + Prettier config
 
 ## License
+
 This project is licensed under the **MIT License**. See `LICENSE` for details.
