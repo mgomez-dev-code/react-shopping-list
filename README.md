@@ -1,7 +1,7 @@
 # React Shopping List (Vite + TypeScript)
 
 [![Vercel](https://img.shields.io/badge/Deploy-Vercel-black)](https://react-shopping-list-mgomez.vercel.app)
-![React](https://img.shields.io/badge/React-18-61DAFB)
+![React](https://img.shields.io/badge/React-19-61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6)
 ![Vite](https://img.shields.io/badge/Vite-7-646CFF)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4-38B2AC)
@@ -42,7 +42,7 @@ This project is automatically deployed using Vercel with GitHub integration.
 
 ## Tech Stack
 
-- React 18 + TypeScript
+- React 19 + TypeScript
 - Vite
 - Tailwind CSS v4
 - (Deployment) Vercel
@@ -94,7 +94,7 @@ This project is automatically deployed using Vercel with GitHub integration.
 
 ## Next Steps (nice-to-haves)
 
-- ✅ Unit tests with **Vitest + React Testing Library**
+- Unit tests with **Vitest + React Testing Library**
 - Sorting & simple categories/priorities
 - Basic empty states and micro-animations
 - ESLint + Prettier config
